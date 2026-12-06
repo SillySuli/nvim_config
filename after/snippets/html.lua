@@ -11,7 +11,7 @@ return {
         "  <head>",
         '    <meta charset="UTF-8">',
         '<link rel="stylesheet" href="styles.css"/>',
-        '<script src="script.js" defer/>'}),
+        '<script src="script.js" defer></script>'}),
         t({ "    <title>"}), i(1), t({"</title>"}),
         t({"", "  </head>",
             "",
